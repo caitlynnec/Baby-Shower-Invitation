@@ -11,7 +11,7 @@ const CONFIG = {
   venueAddress: "[Street address, City, State]",
   mapUrl: "https://www.google.com/maps/search/?api=1&query=YOUR+VENUE+ADDRESS",
   rsvpDeadline: "January 2, 2027",
-  registryUrl: "https://www.example.com/your-registry",
+  registryUrl: "https://my.babylist.com/caryssa-c",
   appsScriptUrl: "https://script.google.com/macros/s/AKfycbzvTnsPC6AjGj2nM3AlzORSmUrtGDFyGCkfHovG5uSxT3N3PGzYk0hvJeku_PkMfPcu/exec"
 };
 
