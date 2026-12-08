@@ -1,16 +1,16 @@
 /*
   EDIT THESE SETTINGS before publishing.
-  Use a local date/time in ISO format, e.g. "2027-01-16T13:00:00".
+  Use a local date/time in ISO format, e.g. "2027-01-09T13:00:00".
 */
 const CONFIG = {
   babyName: "Baby Pias",
-  eventDateTime: "2027-01-16T13:00:00",
-  eventDateLabel: "Saturday, January 16, 2027",
-  eventTimeLabel: "1:00 PM – 4:00 PM",
+  eventDateTime: "2027-01-09T13:00:00",
+  eventDateLabel: "Saturday, January 9, 2027",
+  eventTimeLabel: "1:00 PM – 5:00 PM",
   venueName: "[Venue name]",
   venueAddress: "[Street address, City, State]",
   mapUrl: "https://www.google.com/maps/search/?api=1&query=YOUR+VENUE+ADDRESS",
-  rsvpDeadline: "January 2, 2027",
+  rsvpDeadline: "December 28, 2026",
   registryUrl: "https://my.babylist.com/caryssa-c",
   appsScriptUrl: "https://script.google.com/macros/s/AKfycbzvTnsPC6AjGj2nM3AlzORSmUrtGDFyGCkfHovG5uSxT3N3PGzYk0hvJeku_PkMfPcu/exec"
 };
