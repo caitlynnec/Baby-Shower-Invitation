@@ -9,7 +9,7 @@ const CONFIG = {
   eventTimeLabel: "1:00 PM",
   venueName: "Paradisio Clubhouse",
   venueAddress: "11490 N 168th Ln, Surprise, AZ 85388",
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=1149+N+168th+Ln+Surprise+AZ+85388",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=11490+N+168th+Ln+Surprise+AZ+85388",
   rsvpDeadline: "December 27, 2026",
   registryUrl: "https://my.babylist.com/caryssa-c",
   appsScriptUrl: "https://script.google.com/macros/s/AKfycbzvTnsPC6AjGj2nM3AlzORSmUrtGDFyGCkfHovG5uSxT3N3PGzYk0hvJeku_PkMfPcu/exec"
